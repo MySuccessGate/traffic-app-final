@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Ibrahim OLAOYE. Tous droits réservés.
+﻿# Copyright (c) 2026 Ibrahim OLAOYE. Tous droits réservés.
 from traductions import TEXTES as TRADUCTIONS
 import streamlit as st
 
@@ -22,7 +22,7 @@ model.load_model("best_traffic_model.json")
 @st.cache_data
 def charger_donnees():
     # CORRECTION ICI : plus de dossier "data/"
-    df = pd.read_csv("Metro_Interstate_Traffic_Volume.csv")
+    df = pd.read_csv("data/Metro_Interstate_Traffic_Volume.csv")
     df['date_time'] = pd.to_datetime(df['date_time'])
     df['hour'] = df['date_time'].dt.hour
     df['dayofweek'] = df['date_time'].dt.dayofweek
