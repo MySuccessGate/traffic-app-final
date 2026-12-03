@@ -123,7 +123,7 @@ elif menu == "🧠 Modélisation":
     st.write(t["mod_desc"])
     st.code("hour, dayofweek, temp, rain_1h, snow_1h, clouds_all")
     st.subheader(t["mod_pourquoi"])
-    st.markdown("- Gère les non-linéarités\n- Robuste aux aberrants\n- Bonne généralisation")
+    st.markdown(f"- {t['mod_raison_1']}\n- {t['mod_raison_2']}\n- {t['mod_raison_3']}")
     
     st.subheader(t["mod_importance"])
     features = ['hour', 'dayofweek', 'temp', 'rain_1h', 'snow_1h', 'clouds_all']
